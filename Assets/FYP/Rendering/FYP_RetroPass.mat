@@ -32,29 +32,29 @@ Material:
     - _BlackLevel: 0
     - _Bleed: 0.04
     - _ChromaticOffset: 0.02
-    - _ColorSteps: 20
+    - _ColorSteps: 32
     - _Contrast: 1.07
     - _CrtMaskStrength: 0
     - _Curvature: 0
     - _DitherPatternMode: 0
     - _DitherPatternScale: 1
     - _DitherScale: 1
-    - _DitherStrength: 0.28
+    - _DitherStrength: 0.35
     - _DitherThreshold: 0.5
-    - _FixedVerticalResolution: 420
-    - _Gamma: 1.02
+    - _FixedVerticalResolution: 370
+    - _Gamma: 1.15
     - _GlobalFogEnabled: 1
     - _GlobalFogIntensity: 0.08
     - _HorizontalJitter: 0
-    - _Intensity: 0.45
+    - _Intensity: 0.65
     - _NoiseStrength: 0.06
     - _PixelScale: 1.5
     - _PixelationMode: 1
-    - _Saturation: 1.05
+    - _Saturation: 1
     - _ScanlineStrength: 0.04
-    - _VignetteStrength: 0.12
+    - _VignetteStrength: 0
     m_Colors:
-    - _ColorTint: {r: 1, g: 0.97, b: 0.9, a: 1}
+    - _ColorTint: {r: 1, g: 0.99, b: 0.96, a: 1}
     - _GlobalFogColor: {r: 0.34, g: 0.38, b: 0.42, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

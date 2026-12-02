@@ -112,23 +112,23 @@ MonoBehaviour:
   m_Version: 1
   settings:
     enabled: 1
-    intensity: 0.45
+    intensity: 0.65
     pixelScale: 1.5
     pixelationMode: 1
-    fixedVerticalResolution: 420
-    colorSteps: 20
-    ditherStrength: 0.28
+    fixedVerticalResolution: 370
+    colorSteps: 32
+    ditherStrength: 0.35
     ditherPatternMode: 0
     ditherPatternTexture: {fileID: 0}
     ditherPatternScale: 1
     ditherThreshold: 0.5
     scanlineStrength: 0.04
-    vignetteStrength: 0.12
-    saturation: 1.05
+    vignetteStrength: 0
+    saturation: 1
     contrast: 1.07
     bleed: 0.04
-    colorTint: {r: 1, g: 0.97, b: 0.9, a: 1}
-    gamma: 1.02
+    colorTint: {r: 1, g: 0.99, b: 0.96, a: 1}
+    gamma: 1.15
     blackLevel: 0
     ditherScale: 1
     crtMaskStrength: 0

@@ -202,9 +202,10 @@ Shader "Hidden/Borzblade/Retro Render Toolkit/PSX PS2 Global Pass"
                 sampled.rgb = AdjustSaturationContrast(sampled.rgb);
                 sampled.rgb += (Hash21(input.positionCS.xy + floor(_Time.y * 30.0)) - 0.5h) * _NoiseStrength * 0.08h;
                 sampled.rgb = lerp(sampled.rgb, _GlobalFogColor.rgb, saturate(_GlobalFogEnabled * _GlobalFogIntensity) * _GlobalFogColor.a);
-                sampled.rgb += (dither - 0.5h) * _DitherStrength / steps;
                 half quantizeLevels = max(steps - 1.0h, 1.0h);
-                sampled.rgb = floor(saturate(sampled.rgb) * quantizeLevels + dither * _DitherStrength) / quantizeLevels;
+                half3 encoded = sqrt(saturate(sampled.rgb));
+                encoded = floor(encoded * quantizeLevels + 0.5h + (dither - 0.5h) * _DitherStrength) / quantizeLevels;
+                sampled.rgb = encoded * encoded;
 
                 half scanline = sin(input.positionCS.y * 3.14159265h);
                 sampled.rgb *= 1.0h - saturate((1.0h - scanline) * 0.5h * _ScanlineStrength);

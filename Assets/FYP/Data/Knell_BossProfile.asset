@@ -35,18 +35,18 @@ MonoBehaviour:
     counters:
       lightAttack: 0.95
       heavyAttack: 1
-      dodgeLeft: 0.67
-      dodgeRight: 0.7
+      dodgeLeft: 0.7
+      dodgeRight: 0.74
       dodgeBack: 0.5
       dodgeForward: 0.5
-      moveCloser: 0.51
-      moveAway: 0.51
+      moveCloser: 0.7
+      moveAway: 0.7
       useCover: 0.2
-      sprintAttack: 0.79
+      sprintAttack: 0.76
       kick: 1
       spell: 1
       groundSlam: 1
-      jumpAttack: 0.84
+      jumpAttack: 0.82
   - name: Sweep
     clip: sweep
     kind: 0
@@ -69,12 +69,12 @@ MonoBehaviour:
     counters:
       lightAttack: 1
       heavyAttack: 1
-      dodgeLeft: 0.55
-      dodgeRight: 0.55
-      dodgeBack: 0.43
-      dodgeForward: 0.6
+      dodgeLeft: 0.61
+      dodgeRight: 0.62
+      dodgeBack: 0.45
+      dodgeForward: 0.68
       moveCloser: 1
-      moveAway: 0.87
+      moveAway: 0.91
       useCover: 0.3
       sprintAttack: 1
       kick: 1
@@ -103,12 +103,12 @@ MonoBehaviour:
     counters:
       lightAttack: 1
       heavyAttack: 1
-      dodgeLeft: 0.86
-      dodgeRight: 0.86
-      dodgeBack: 0.37
-      dodgeForward: 0.86
+      dodgeLeft: 0.89
+      dodgeRight: 0.89
+      dodgeBack: 0.3
+      dodgeForward: 0.89
       moveCloser: 1
-      moveAway: 0.64
+      moveAway: 0.78
       useCover: 0.1
       sprintAttack: 1
       kick: 1
@@ -141,8 +141,8 @@ MonoBehaviour:
       dodgeRight: 1
       dodgeBack: 0.75
       dodgeForward: 0.75
-      moveCloser: 0.66
-      moveAway: 0.66
+      moveCloser: 0.82
+      moveAway: 0.82
       useCover: 0.6
       sprintAttack: 0.85
       kick: 1
@@ -169,20 +169,20 @@ MonoBehaviour:
     rockSpeed: 0
     spotRadius: 0
     counters:
-      lightAttack: 1
+      lightAttack: 0.99
       heavyAttack: 1
-      dodgeLeft: 0.32
-      dodgeRight: 0.24
-      dodgeBack: 0.27
-      dodgeForward: 0.27
+      dodgeLeft: 0.43
+      dodgeRight: 0.38
+      dodgeBack: 0.33
+      dodgeForward: 0.33
       moveCloser: 0.96
       moveAway: 0.96
       useCover: 0.3
-      sprintAttack: 1
+      sprintAttack: 0.97
       kick: 1
       spell: 1
       groundSlam: 1
-      jumpAttack: 1
+      jumpAttack: 0.98
   - name: Thrust
     clip: thrust
     kind: 0
@@ -203,20 +203,20 @@ MonoBehaviour:
     rockSpeed: 0
     spotRadius: 0
     counters:
-      lightAttack: 1
+      lightAttack: 0.99
       heavyAttack: 1
-      dodgeLeft: 0.27
-      dodgeRight: 0.27
-      dodgeBack: 0.23
-      dodgeForward: 0.23
-      moveCloser: 0.94
-      moveAway: 0.94
+      dodgeLeft: 0.35
+      dodgeRight: 0.37
+      dodgeBack: 0.3
+      dodgeForward: 0.3
+      moveCloser: 0.95
+      moveAway: 0.95
       useCover: 0.3
-      sprintAttack: 0.99
+      sprintAttack: 0.96
       kick: 1
       spell: 1
       groundSlam: 1
-      jumpAttack: 1
+      jumpAttack: 0.98
   - name: Spin
     clip: spin
     kind: 0
@@ -244,7 +244,7 @@ MonoBehaviour:
       dodgeBack: 0.57
       dodgeForward: 0.85
       moveCloser: 1
-      moveAway: 0.77
+      moveAway: 0.89
       useCover: 0.3
       sprintAttack: 1
       kick: 1
@@ -278,7 +278,7 @@ MonoBehaviour:
       dodgeBack: 0.49
       dodgeForward: 0.49
       moveCloser: 1
-      moveAway: 0.99
+      moveAway: 1
       useCover: 0.3
       sprintAttack: 1
       kick: 1
@@ -379,8 +379,8 @@ MonoBehaviour:
       dodgeRight: 1
       dodgeBack: 1
       dodgeForward: 1
-      moveCloser: 0.62
-      moveAway: 0.22
+      moveCloser: 1
+      moveAway: 0.87
       useCover: 0.3
       sprintAttack: 1
       kick: 1
@@ -413,8 +413,8 @@ MonoBehaviour:
       dodgeRight: 1
       dodgeBack: 1
       dodgeForward: 1
-      moveCloser: 0.45
-      moveAway: 0.33
+      moveCloser: 1
+      moveAway: 1
       useCover: 0.3
       sprintAttack: 1
       kick: 1
@@ -459,7 +459,6 @@ MonoBehaviour:
   turnSpeed: 90
   windupTurnSpeed: 45
   preferredDistance: 6
-  idleTime: 0.6
   backOffDistance: 3
   strafeSpeed: 1.5
   poise: 100
